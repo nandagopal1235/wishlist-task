@@ -1,0 +1,18 @@
+<button
+  class="wishlist-btn"
+  data-id="{{ product.id }}"
+  data-title="{{ product.title }}"
+  data-image="{{ product.featured_image | image_url: width: 400 }}"
+  data-price="{{ product.price | money }}"
+  data-url="{{ product.url }}">
+  ♡ Add to Wishlist
+</button>
+<script src="{{ 'wishlist.js' | asset_url }}" defer></script>
+<link rel="stylesheet" href="{{ 'wishlist.css' | asset_url }}">
+{% schema %}
+{
+  "name": "Wishlist Button",
+  "target": "section",
+  "settings": []
+}
+{% endschema %}

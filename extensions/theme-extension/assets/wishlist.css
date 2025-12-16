@@ -1,0 +1,38 @@
+.wishlist-btn {
+  border: 1px solid black;
+  padding: 10px;
+  background: transparent;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.wishlist-btn.active {
+  background: red;
+  color: white;
+}
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.wishlist-card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  position: relative;
+}
+
+.wishlist-card img {
+  width: 100%;
+}
+
+.wishlist-card button {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
